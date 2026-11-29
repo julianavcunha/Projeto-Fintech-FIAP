@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Painel do cliente Peridot com saldo, movimentações e ações rápidas."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="dist\css\styles.css" />
+    <title>Peridot | Painel do Cliente</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="min-h-256 min-w-[320px] bg-[#D2F8DC] font-['Nunito',sans-serif] text-[#2e4f21]">
+    <header class="bg-[#1E6B47] text-white px-6 py-4 flex justify-between items-center shadow-md">
+      <div class="flex items-center gap-4">
+        <button class="cursor-pointer hover:opacity-80"><svg xmlns="http://www.w3.org/2000/svg" class="size-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+    <a href="#" class="font-medium text-sm hover:opacity-80 transition-opacity">Home</a>
+    <div class="bg-white text-slate-800 px-4 py-1.5 rounded-full text-sm font-semibold flex items-center gap-2 cursor-pointer">
+      <span>Painel do Cliente</span>
+      <svg xmlns="http://www.w3.org/2000/svg" class="size-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+      </svg>
+    </div>
+      </div>
+    <div class="flex items-center gap-2">
+      <div class="size-6 bg-emerald-300 rounded-md rotate-45 flex items-center justify-center">
+        <div class="size-2.5 bg-[#1E6B47] rounded-sm"></div>
+      </div>
+      <span class="font-bold tracking-wider text-sm">PERIDOT</span>
+    </div>
+    </header>
+
+    <main class="dashboard">
+      <h1>Bom dia, Nathalia!</h1>
+
+      <section id="account" class="account-card" aria-label="Resumo e movimentações da conta">
+        <nav class="account-navigation" aria-label="Áreas da conta">
+          <div class="account-tabs" role="tablist">
+            <button class="active" type="button" role="tab" aria-selected="true">Saldo</button>
+            <button type="button" role="tab" aria-selected="false">Extratos</button>
+            <button type="button" role="tab" aria-selected="false">Pagamentos</button>
+            <button type="button" role="tab" aria-selected="false">Investimentos</button>
+          </div>
+        </nav>
+
+        <input
+          id="account-position"
+          class="account-scrubber"
+          type="range"
+          min="0"
+          max="3"
+          value="0"
+          step="1"
+          aria-label="Selecionar área da conta"
+        />
+
+        <div class="balance">
+          <p class="balance-label">Saldo disponível</p>
+          <strong class="balance-value">R$ 5.347,60</strong>
+          <button class="visibility-button" type="button" aria-label="Ocultar saldo">
+            <img src="assets/visibility-eye.svg" alt="" />
+          </button>
+        </div>
+
+        <button class="credit-card" type="button">
+          <img src="assets/credit-card.svg" alt="" />
+          <span>Cartão de crédito</span>
+        </button>
+
+        <section class="transactions" aria-labelledby="transactions-title">
+          <h2 id="transactions-title">Últimas movimentações</h2>
+          <article>
+            <div>
+              <strong>Pix recebido</strong>
+              <time datetime="2026-11-18T10:42">Hoje · 10:42</time>
+            </div>
+            <strong class="transaction-value">+ R$ 250,00</strong>
+          </article>
+          <article>
+            <div>
+              <strong>Compra no débito</strong>
+              <time datetime="2026-11-17T18:20">Ontem · 18:20</time>
+            </div>
+            <strong class="transaction-value">− R$ 82,90</strong>
+          </article>
+        </section>
+      </section>
+
+      <aside class="monthly-summary" aria-labelledby="monthly-summary-title">
+        <h2 id="monthly-summary-title">Resumo do mês</h2>
+        <p class="month">Novembro · 2026</p>
+
+        <dl>
+          <div class="summary-row">
+            <dt>Entradas</dt>
+            <dd>R$ 6.200,00</dd>
+          </div>
+          <div class="summary-bar entries"><span></span></div>
+
+          <div class="summary-row">
+            <dt>Saídas</dt>
+            <dd>R$ 2.850,00</dd>
+          </div>
+          <div class="summary-bar exits"><span></span></div>
+        </dl>
+
+        <div class="monthly-difference">
+          <span>Diferença do mês</span>
+          <strong>+ R$ 3.350,00</strong>
+        </div>
+      </aside>
+
+      <section id="quick-actions" class="quick-actions" aria-labelledby="quick-actions-title">
+        <h2 id="quick-actions-title" class="mb-6.25 ml-6.25 text-[26px] leading-tight font-bold">Ações rápidas</h2>
+        <div class="quick-actions-grid grid grid-cols-[repeat(4,186px)] gap-4">
+          <button type="button">
+            <img src="assets/pix.svg" alt="" />
+            <span>Pix</span>
+          </button>
+          <button type="button">
+            <img src="assets/transfer.svg" alt="" />
+            <span>Transferir</span>
+          </button>
+          <button type="button">
+            <img src="assets/boleto.svg" alt="" />
+            <span>Pagar boleto</span>
+          </button>
+          <button type="button">
+            <img src="assets/deposit.svg" alt="" />
+            <span>Depositar</span>
+          </button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
