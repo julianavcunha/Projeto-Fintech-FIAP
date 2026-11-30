@@ -23,6 +23,7 @@
   </head>
 
   <body class="min-h-256 min-w-[320px] bg-[#D2F8DC] font-['Nunito',sans-serif] text-[#2e4f21]">
+    <!-- Cabeçalho: navegação e identidade visual -->
     <header class="bg-[#1E6B47] text-white px-6 py-4 flex justify-between items-center shadow-md">
       <div class="flex items-center gap-4">
         <button class="cursor-pointer hover:opacity-80"><svg xmlns="http://www.w3.org/2000/svg" class="size-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -43,109 +44,150 @@
       </div>
       <span class="font-bold tracking-wider text-sm">PERIDOT</span>
     </div>
+    <!-- Fim do cabeçalho -->
     </header>
 
-    <main class="dashboard">
-      <h1>Bom dia, Nathalia!</h1>
-
-      <section id="account" class="account-card" aria-label="Resumo e movimentações da conta">
-        <nav class="account-navigation" aria-label="Áreas da conta">
-          <div class="account-tabs" role="tablist">
-            <button class="active" type="button" role="tab" aria-selected="true">Saldo</button>
-            <button type="button" role="tab" aria-selected="false">Extratos</button>
-            <button type="button" role="tab" aria-selected="false">Pagamentos</button>
-            <button type="button" role="tab" aria-selected="false">Investimentos</button>
-          </div>
-        </nav>
-
-        <input
-          id="account-position"
-          class="account-scrubber"
-          type="range"
-          min="0"
-          max="3"
-          value="0"
-          step="1"
-          aria-label="Selecionar área da conta"
-        />
-
-        <div class="balance">
-          <p class="balance-label">Saldo disponível</p>
-          <strong class="balance-value">R$ 5.347,60</strong>
-          <button class="visibility-button" type="button" aria-label="Ocultar saldo">
-            <img src="assets/visibility-eye.svg" alt="" />
-          </button>
+    <!-- Conteúdo principal do painel -->
+    <main class="max-w-6x1 mx-auto px-6 mt-6">
+      <!-- Saudação e notificações -->
+      <div class="flex justify-between items-center mb-6">
+        <h1 class="text-2x1 sm:text-3x1 font-semibold text-slate-800">Bom dia, Nathália!</h1>
+        <div class="relative bg-white p-2.5 rounded-full shadow-sm cursor-pointer">
+          <svg xmlns="http://www.w3.org/2000/svg" class="size-5 text-slate-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" />
+          </svg>
+          <span class="absolute -top-1 -right-1 bg-emerald-600 text-white text-[10px] font-bold size-4 rounded-full flex items-center justify-center">3</span>
         </div>
+      </div>
 
-        <button class="credit-card" type="button">
-          <img src="assets/credit-card.svg" alt="" />
-          <span>Cartão de crédito</span>
-        </button>
-
-        <section class="transactions" aria-labelledby="transactions-title">
-          <h2 id="transactions-title">Últimas movimentações</h2>
-          <article>
-            <div>
-              <strong>Pix recebido</strong>
-              <time datetime="2026-11-18T10:42">Hoje · 10:42</time>
+      <!-- Grade principal: conta à esquerda e resumo do mês à direita -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <!-- Coluna esquerda: conta e ações rápidas -->
+        <div class="lg:col-span-2 space-y-8">
+          <!-- Cartão da conta: navegação, saldo e movimentações -->
+          <div class="bg-white rounded-3x1 p-6 shadow-sm border border-emerald-100/60 flex flex-col justify-between">
+            <!-- Navegação entre áreas da conta -->
+            <div class="flex items-center gap-2 overflow-x-auto pb-2 mb-4 scrollbar-none">
+              <button class="bg-[#1E6B47] text-white px-6 py-2 rounded-full font-medium text-sm transition-all shrink-0">Saldo</button>
+              <button class="bg-slate-100 hover:bg-slate-200 text-slate-700 px-6 py-2 rounded-full font-medium text-sm transition-all shrink-0">Extratos</button>
+              <button class="bg-slate-100 hover:bg-slate-200 text-slate-700 px-6 py-2 rounded-full font-medium text-sm transition-all shrink-0">Pagamentos</button>
+              <button class="bg-slate-100 hover:bg-slate-200 text-slate-700 px-6 py-2 rounded-full font-medium text-sm transition-all shrink-0">Investimentos</button>
             </div>
-            <strong class="transaction-value">+ R$ 250,00</strong>
-          </article>
-          <article>
-            <div>
-              <strong>Compra no débito</strong>
-              <time datetime="2026-11-17T18:20">Ontem · 18:20</time>
+            <div class="h-1 bg-emerald-100 rounded-full mb-6 overflow-hidden">
+              <div class="h-full bg-[#1E6B47] w-1/3 rounded-full"></div>
             </div>
-            <strong class="transaction-value">− R$ 82,90</strong>
-          </article>
-        </section>
-      </section>
 
-      <aside class="monthly-summary" aria-labelledby="monthly-summary-title">
-        <h2 id="monthly-summary-title">Resumo do mês</h2>
-        <p class="month">Novembro · 2026</p>
+            <!-- Saldo e últimas movimentações -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <!-- Saldo disponível e atalho para cartão de crédito -->
+              <div class="flex flex-col justify-between space-y-4">
+                <div>
+                  <div class="flex items-center gap-2 text-slate-500 text-xs font-medium">
+                    <span>Saldo disponível</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" class="size-4 cursor-pointer hover:text-slate-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                    </svg>
+                  </div>
+                  <h2 class="text-3x1 sm:text-4x1 font-extrabold text-slate-800 mt-1">R$ 5.347,60</h2>
+                </div>
+                <button class="bg-[#D8F5DD] hover:bg-[#c2f0c9] text-[#1E6B47] px-4 py-3 rounded-2x1 flex items-center gap-3 text-sm font-semibold transition-colors cursor-pointer w-full mt-auto">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="size-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                  <span>Cartão de crédito</span>
+                </button>
+              </div>
 
-        <dl>
-          <div class="summary-row">
-            <dt>Entradas</dt>
-            <dd>R$ 6.200,00</dd>
+              <!-- Últimas movimentações -->
+              <div class="border-t sm:border-t-0 sm:border border-slate-100 pt-4 sm:pt-0 sm:pl-6 space-y-4">
+                <h3 class="text-sm font-bold text-slate-700">Últimas movimentações</h3>
+                <div class="space-y-3 text-xs">
+                  <div class="flex justify-between items-center">
+                    <div>
+                      <p class="font-medium text-slate-800">Pix recebido</p>
+                      <p class="text-slate-400 text-[11px]">Hoje · 10:42</p>
+                    </div>
+                    <span class="font-bold text-[#1E6B47] text-sm">+ R$ 250,00</span>
+                  </div>
+                  <div class="flex justify-between items-center">
+                    <div>
+                      <p class="font-medium text-slate-800">Compra no débito</p>
+                      <p class="text-slate-400 text-[11px]">Ontem · 18:20</p>
+                    </div>
+                    <span class="font-bold text-red-800 text-sm">- R$82,90</span>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
-          <div class="summary-bar entries"><span></span></div>
+          <!-- Fim do cartão da conta -->
 
-          <div class="summary-row">
-            <dt>Saídas</dt>
-            <dd>R$ 2.850,00</dd>
+          <!-- Ações rápidas -->
+          <div>
+            <h2 class="text-base font-bold text-slate-700 mb-4">Ações Rápidas</h2>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+              <button type="button" class="bg-white hover:bg-emerald-50/50 p-5 rounded-2xl border border-emerald-100/60 shadow-sm flex flex-col items-center justify-center gap-3 cursor-pointer transition-all hover:scale-[1.02]">
+                <svg xmlns="http://www.w3.org/2000/svg" class="size-6 text-slate-700 rotate-45" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <rect x="7" y="7" width="10" height="10" stroke-width="2" rx="1" />
+                </svg>
+                <span class="text-xs font-semibold text-slate-700">Pix</span>
+              </button>
+              <button type="button" class="bg-white hover:bg-emerald-50/50 p-5 rounded-2xl border border-emerald-100/60 shadow-sm flex flex-col items-center justify-center gap-3 cursor-pointer transition-all hover:scale-[1.02]">
+                <svg xmlns="http://www.w3.org/2000/svg" class="size-6 text-slate-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+                </svg>
+                <span class="text-xs font-semibold text-slate-700">Transferir</span>
+              </button>
+              <button type="button" class="bg-white hover:bg-emerald-50/50 p-5 rounded-2xl border border-emerald-100/60 shadow-sm flex flex-col items-center justify-center gap-3 cursor-pointer transition-all hover:scale-[1.02]">
+                <svg xmlns="http://www.w3.org/2000/svg" class="size-6 text-slate-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 3h7l5 5v13H5V3h2zm7 1v5h5M8 13h8m-8 4h8" />
+                </svg>
+                <span class="text-xs font-semibold text-slate-700">Pagar boleto</span>
+              </button>
+              <button type="button" class="bg-white hover:bg-emerald-50/50 p-5 rounded-2xl border border-emerald-100/60 shadow-sm flex flex-col items-center justify-center gap-3 cursor-pointer transition-all hover:scale-[1.02]">
+                <svg xmlns="http://www.w3.org/2000/svg" class="size-6 text-slate-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15V3m0 0L8 7m4-4l4 4M5 13v6a2 2 0 002 2h10a2 2 0 002-2v-6" />
+                </svg>
+                <span class="text-xs font-semibold text-slate-700">Depositar</span>
+              </button>
+            </div>
           </div>
-          <div class="summary-bar exits"><span></span></div>
-        </dl>
-
-        <div class="monthly-difference">
-          <span>Diferença do mês</span>
-          <strong>+ R$ 3.350,00</strong>
+          <!-- Fim das ações rápidas -->
         </div>
-      </aside>
+        <!-- Fim da coluna esquerda -->
 
-      <section id="quick-actions" class="quick-actions" aria-labelledby="quick-actions-title">
-        <h2 id="quick-actions-title" class="mb-6.25 ml-6.25 text-[26px] leading-tight font-bold">Ações rápidas</h2>
-        <div class="quick-actions-grid grid grid-cols-[repeat(4,186px)] gap-4">
-          <button type="button">
-            <img src="assets/pix.svg" alt="" />
-            <span>Pix</span>
-          </button>
-          <button type="button">
-            <img src="assets/transfer.svg" alt="" />
-            <span>Transferir</span>
-          </button>
-          <button type="button">
-            <img src="assets/boleto.svg" alt="" />
-            <span>Pagar boleto</span>
-          </button>
-          <button type="button">
-            <img src="assets/deposit.svg" alt="" />
-            <span>Depositar</span>
-          </button>
+        <!-- Resumo mensal -->
+        <div class="space-y-6">
+          <div>
+            <h2 class="text-lg font-bold text-slate-800">Resumo do Mês</h2>
+            <p class="text-xs text-slate-400">Novembro · 2026</p>
+          </div>
+
+          <!-- Total de entradas -->
+          <div class="space-y-2">
+            <div class="flex flex-col gap-1 text-xs font-semibold">
+              <span class="text-slate-600">Entradas</span>
+              <span class="text-emerald-800 font-bold">R$ 6.200,00</span>
+            </div>
+            <div class="flex flex-col gap-1 text-xs font-semibold">
+              <span class="text-slate-600">Saídas</span>
+              <span class="text-red-800 font-bold">- R$2.850</span>
+            </div>
+            <div class="h-2 bg-slate-100 rounded-full overflow-hidden">
+              <div class="h-full bg-emerald-400 w-1/2 rounded-full"></div>
+            </div>
+          </div>
+
+          <!-- Diferença do mês -->
+          <div class="bg-[#C8F5D3] p-4 rounded-2x1">
+            <p class="text-xs font-medium text-slate-700">Diferença do mês</p>
+            <p class="text-xl font-black text-[#1E6B47] mt-1">+ R$ 3.350,00</p>
+          </div>
         </div>
-      </section>
+        <!-- Fim do resumo mensal -->
+      </div>
+      <!-- Fim da grade principal -->
     </main>
   </body>
 </html>
