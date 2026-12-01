@@ -17,23 +17,23 @@
     <title>Peridot | Painel do Cliente</title>
   </head>
 
-  <body class="min-h-screen min-w-80 bg-[#d2f8dc] font-['Nunito',sans-serif] text-[#2e4f21]">
+  <body class="min-h-screen bg-[#d2f8dc] font-['Nunito',sans-serif] text-[#2e4f21]">
     <!-- Cabeçalho -->
     <header class="relative isolate overflow-hidden">
       <div class="absolute inset-y-0 left-0 -z-10 w-[85%] rounded-br-[4rem] bg-linear-to-r from-[#145933] to-[#247a4f]"></div>
 
-      <div class="mx-auto flex min-h-28 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
-        <nav class="flex min-w-0 items-center gap-2 sm:gap-4" aria-label="Navegação principal">
+      <div class="mx-auto flex min-h-32 max-w-7xl flex-col items-stretch gap-3 px-3 py-4 sm:min-h-28 sm:flex-row sm:items-center sm:justify-between sm:gap-4 sm:px-6 sm:py-0">
+        <nav class="order-2 flex w-full min-w-0 items-center gap-2 sm:order-1 sm:w-auto sm:gap-4" aria-label="Navegação principal">
           <a
             href="#"
-            class="rounded-full px-3 py-2 text-sm font-semibold text-white transition-opacity hover:opacity-80 sm:px-5 sm:text-lg"
+            class="shrink-0 rounded-full px-3 py-2 text-sm font-semibold text-white transition-opacity hover:opacity-80 sm:px-5 sm:text-lg"
           >
             Home
           </a>
 
           <button
             type="button"
-            class="flex min-w-0 items-center gap-2 rounded-full bg-white px-4 py-3 font-semibold text-[#2e4f21] shadow-sm transition hover:bg-emerald-50 sm:gap-8 sm:px-7 sm:text-lg"
+            class="flex min-w-0 flex-1 items-center justify-between gap-2 rounded-full bg-white px-4 py-3 text-sm font-semibold text-[#2e4f21] shadow-sm transition hover:bg-emerald-50 sm:flex-none sm:gap-8 sm:px-7 sm:text-lg"
           >
             <span class="truncate">Painel do Cliente</span>
             <svg
@@ -53,12 +53,12 @@
           </button>
         </nav>
 
-        <a href="#" class="flex shrink-0 flex-col items-center gap-1 text-[#145933]">
+        <a href="#" class="order-1 flex shrink-0 items-center self-end gap-2 text-white sm:order-2 sm:flex-col sm:self-auto sm:gap-1 sm:text-[#145933]">
           <span
-            class="flex size-10 rotate-45 items-center justify-center rounded-xl border-4 border-[#145933] bg-emerald-200 sm:size-12"
+            class="flex size-8 rotate-45 items-center justify-center rounded-lg border-4 border-white bg-emerald-200 sm:size-12 sm:rounded-xl sm:border-[#145933]"
             aria-hidden="true"
           >
-            <span class="size-3 rounded-sm bg-[#145933]"></span>
+            <span class="size-2 rounded-sm bg-[#145933] sm:size-3"></span>
           </span>
           <span class="text-[10px] font-extrabold tracking-widest sm:text-xs">PERIDOT</span>
         </a>
@@ -66,13 +66,13 @@
     </header>
 
     <!-- Conteúdo principal -->
-    <main class="mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-14">
-      <div class="mb-8 flex items-center justify-between sm:px-6">
-        <h1 class="text-3xl font-semibold tracking-tight sm:text-4xl">Bom dia, Nathália!</h1>
+    <main class="mx-auto max-w-7xl px-3 py-8 sm:px-6 sm:py-14">
+      <div class="mb-6 flex items-center justify-between gap-3 px-1 sm:mb-8 sm:px-6">
+        <h1 class="min-w-0 text-2xl font-semibold tracking-tight sm:text-4xl">Bom dia, Nathália!</h1>
 
         <button
           type="button"
-          class="relative rounded-full bg-white p-3 shadow-sm transition hover:-translate-y-0.5"
+          class="relative shrink-0 rounded-full bg-white p-3 shadow-sm transition hover:-translate-y-0.5"
           aria-label="Notificações"
         >
           <svg
@@ -101,7 +101,7 @@
         <!-- Conta e ações rápidas -->
         <div class="space-y-8 lg:col-span-2">
           <section
-            class="rounded-4xl border border-emerald-100 bg-white/80 p-5 shadow-[0_10px_30px_rgba(13,64,36,0.08)] backdrop-blur-sm sm:p-7"
+            class="rounded-3xl border border-emerald-100 bg-white/80 p-4 shadow-[0_10px_30px_rgba(13,64,36,0.08)] backdrop-blur-sm sm:rounded-4xl sm:p-7"
             aria-labelledby="conta-titulo"
           >
             <h2 id="conta-titulo" class="sr-only">Conta e movimentações</h2>
@@ -116,19 +116,19 @@
                 </button>
                 <button
                   type="button"
-                  class="rounded-3xl border border-emerald-100 bg-slate-50 px-8 py-4 font-semibold transition hover:bg-emerald-50 sm:min-w-40"
+                  class="rounded-2xl border border-emerald-100 bg-slate-50 px-6 py-3 text-sm font-semibold transition hover:bg-emerald-50 sm:min-w-40 sm:rounded-3xl sm:px-8 sm:py-4 sm:text-base"
                 >
                   Extratos
                 </button>
                 <button
                   type="button"
-                  class="rounded-3xl border border-emerald-100 bg-slate-50 px-8 py-4 font-semibold transition hover:bg-emerald-50 sm:min-w-40"
+                  class="rounded-2xl border border-emerald-100 bg-slate-50 px-6 py-3 text-sm font-semibold transition hover:bg-emerald-50 sm:min-w-40 sm:rounded-3xl sm:px-8 sm:py-4 sm:text-base"
                 >
                   Pagamentos
                 </button>
                 <button
                   type="button"
-                  class="rounded-3xl border border-emerald-100 bg-slate-50 px-8 py-4 font-semibold transition hover:bg-emerald-50 sm:min-w-44"
+                  class="rounded-2xl border border-emerald-100 bg-slate-50 px-6 py-3 text-sm font-semibold transition hover:bg-emerald-50 sm:min-w-44 sm:rounded-3xl sm:px-8 sm:py-4 sm:text-base"
                 >
                   Investimentos
                 </button>
@@ -168,7 +168,7 @@
                       </svg>
                     </button>
                   </div>
-                  <p class="mt-1 text-4xl font-extrabold tracking-tight">R$ 5.347,60</p>
+                  <p class="mt-1 text-3xl font-extrabold tracking-tight sm:text-4xl">R$ 5.347,60</p>
                 </div>
 
                 <button
@@ -197,20 +197,20 @@
               <div>
                 <h3 class="mb-3 text-xl font-bold">Últimas movimentações</h3>
 
-                <div class="flex items-start justify-between gap-4 border-b border-slate-200 py-4">
+                <div class="flex items-start justify-between gap-2 border-b border-slate-200 py-4 sm:gap-4">
                   <div>
                     <p class="font-semibold">Pix recebido</p>
                     <p class="text-sm text-slate-500">Hoje · 10:42</p>
                   </div>
-                  <strong class="whitespace-nowrap">+ R$ 250,00</strong>
+                  <strong class="whitespace-nowrap text-sm sm:text-base">+ R$ 250,00</strong>
                 </div>
 
-                <div class="flex items-start justify-between gap-4 py-4">
+                <div class="flex items-start justify-between gap-2 py-4 sm:gap-4">
                   <div>
                     <p class="font-semibold">Compra no débito</p>
                     <p class="text-sm text-slate-500">Ontem · 18:20</p>
                   </div>
-                  <strong class="whitespace-nowrap">− R$ 82,90</strong>
+                  <strong class="whitespace-nowrap text-sm sm:text-base">− R$ 82,90</strong>
                 </div>
               </div>
             </div>
@@ -266,7 +266,7 @@
 
         <!-- Resumo mensal -->
         <aside
-          class="h-fit rounded-4xl border border-emerald-100 bg-white/80 p-7 shadow-[0_10px_30px_rgba(13,64,36,0.08)]"
+          class="h-fit rounded-3xl border border-emerald-100 bg-white/80 p-5 shadow-[0_10px_30px_rgba(13,64,36,0.08)] sm:rounded-4xl sm:p-7"
           aria-labelledby="resumo-titulo"
         >
           <h2 id="resumo-titulo" class="text-2xl font-bold">Resumo do mês</h2>
@@ -288,7 +288,7 @@
 
           <div class="mt-8 rounded-2xl bg-[#d2f8dc] p-5">
             <p class="font-semibold">Diferença do mês</p>
-            <p class="mt-1 text-3xl font-extrabold">+ R$ 3.350,00</p>
+            <p class="mt-1 text-2xl font-extrabold sm:text-3xl">+ R$ 3.350,00</p>
           </div>
         </aside>
       </div>
