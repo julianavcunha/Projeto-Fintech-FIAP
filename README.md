@@ -1,47 +1,27 @@
-# Peridot — Painel do Cliente
+# PERIDOT - Painel do Cliente
+## O que é esse repositório?
 
-Projeto acadêmico de uma interface de internet banking, desenvolvido para uma
-atividade da FIAP. A aplicação apresenta um painel financeiro responsivo com
-saldo, movimentações recentes, ações rápidas e resumo mensal.
+Um projeto acadêmico desenvolvido dentro do Visual Studio Code proveniente do curso de Análise e Desenvolvimento de Sistemas (FIAP). Tem como principal objetivo a criação de uma página web responsiva, relacionada à Fintech idealizada em projetos anteriores. Requisitos obrigatórios: 
 
-O objetivo do projeto é praticar a construção de interfaces com HTML semântico
-e Tailwind CSS, adaptando uma referência visual criada no Figma para uma
-implementação compatível com diferentes tamanhos de tela.
+<ul>
+  <li>HTML5;</li>
+  <li>Tailwind CSS;</li>
+  <li>Responsividade a diferentes layouts;</li>
+  <li>Padronização e identidade visual coerente.</li>
+</ul>
 
-## Funcionalidades
+## Funcionalidades:
 
-- Visualização do saldo disponível
-- Lista de movimentações recentes
-- Atalhos para Pix, transferência, pagamento de boleto e depósito
-- Resumo mensal de entradas e saídas
-- Navegação horizontal entre áreas da conta
-- Layout responsivo para dispositivos móveis e desktop
-- Elementos com estados de `hover` e transições simples
+<ul>
+  <li>Visualização do saldo disponível;</li>
+  <li>Lista de movimentações recentes;</li>
+  <li>Atalhos para Pix, transferência, pagamento de boleto e depósito;</li>
+  <li>Resumo mensal de entradas e saídas.</li>
+</ul>
 
+> [!NOTE]
 > Este projeto é um protótipo visual. Os botões e valores exibidos são
 > demonstrativos e não estão conectados a uma API ou banco de dados.
-
-## Tecnologias utilizadas
-
-- HTML5
-- Tailwind CSS 4
-- Tailwind CSS CLI
-- Google Fonts — Nunito
-- npm
-
-## Responsividade
-
-A interface foi construída seguindo uma abordagem mobile first. O layout foi
-testado em viewports de:
-
-- 320 px
-- 375 px
-- 430 px
-- Desktop
-
-Em telas menores, os componentes são reorganizados verticalmente, as ações
-rápidas são exibidas em duas colunas e as abas da conta podem ser navegadas
-horizontalmente sem causar rolagem na página inteira.
 
 ## Estrutura do projeto
 
@@ -101,21 +81,14 @@ As classes do Tailwind devem ser editadas em `dist/index.html`. O arquivo
 `dist/css/styles.css` é gerado automaticamente e não deve ser alterado
 manualmente.
 
-## Acessibilidade
-
-O projeto utiliza:
-
-- Elementos semânticos, como `header`, `nav`, `main`, `section` e `aside`
-- Hierarquia de títulos
-- Textos alternativos e elementos decorativos ocultos de leitores de tela
-- Rótulos acessíveis em botões que possuem apenas ícones
-- Contraste entre textos, fundos e componentes interativos
-
 ## Referência visual
 
-O layout foi baseado em uma interface criada no Figma. Alguns efeitos avançados
-da referência foram adaptados para gradientes, sombras e transparências
-disponíveis no Tailwind CSS, mantendo o código adequado ao escopo da atividade.
+O layout foi baseado em uma interface criada no Figma. Algumas estilizações presentes no design original foram substituídas por alternativas de nível menos avançado, como gradientes, sombras e transparências, porém sem afetar as requisições obrigatórias: 
+
+<img width="1440" height="1024" alt="INSPO" src="https://github.com/user-attachments/assets/d993e6d0-66e5-4e72-9ee6-b5afb5d6b774" />
+
+
+
 
 ## Autora
 
