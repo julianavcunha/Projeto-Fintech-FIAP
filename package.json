@@ -9,16 +9,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/julianavcunha/Fintech---FIAP.git"
+    "url": "git+https://github.com/julianavcunha/Projeto-Fintech-FIAP.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/julianavcunha/Fintech---FIAP/issues"
+    "url": "https://github.com/julianavcunha/Projeto-Fintech-FIAP/issues"
   },
-  "homepage": "https://github.com/julianavcunha/Fintech---FIAP#readme",
+  "homepage": "https://github.com/julianavcunha/Projeto-Fintech-FIAP#readme",
   "dependencies": {
     "@tailwindcss/cli": "^4.3.5",
     "tailwindcss": "^4.3.5"

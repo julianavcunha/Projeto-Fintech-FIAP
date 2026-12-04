@@ -26,7 +26,7 @@ Um projeto acadêmico desenvolvido dentro do Visual Studio Code proveniente do c
 ## Estrutura do projeto
 
 ```text
-Fintech---FIAP/
+Projeto-Fintech-FIAP/
 ├── dist/
 │   ├── css/
 │   │   └── styles.css    # CSS gerado pelo Tailwind
@@ -50,8 +50,8 @@ Fintech---FIAP/
 Clone o repositório:
 
 ```bash
-git clone https://github.com/julianavcunha/Fintech---FIAP.git
-cd Fintech---FIAP
+git clone https://github.com/julianavcunha/Projeto-Fintech-FIAP.git
+cd Projeto-Fintech-FIAP
 ```
 
 Instale as dependências:
